@@ -1,0 +1,315 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>26/6/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Aug 22 00:53:40 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>139 seconds (139178 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Format : Selecting multiple user types", "testing site1"</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at stepDefinition.InvoiceAppModule.click_on_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc19(InvoiceAppModule.java:254)
+	at ✽.Click on Register and validate error or lack of success message from testData id TC19(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:107)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1669623716", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1669623716'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at stepDefinition.InvoiceAppModule.click_on_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc19(InvoiceAppModule.java:254)
+	at ✽.Click on Register and validate error or lack of success message from testData id TC19(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:107)
+</pre></div></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate quantity format : Negative quantity values", "testing site2"</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_or_no_results_tc06(PurchaseAppModule.java:114)
+	at ✽.Click Show Selected Items and verify error or no results (TC06)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:46)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace416692630", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace416692630'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_or_no_results_tc06(PurchaseAppModule.java:114)
+	at ✽.Click Show Selected Items and verify error or no results (TC06)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:46)
+</pre></div></td>
+<td>7</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate quantity format : Invalid input", "testing site2"</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_message_or_no_results_displayed_test_data_id_tc03(PurchaseAppModule.java:80)
+	at ✽.Click Show Selected Items and verify error message or no results displayed (TestData ID: TC03)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:34)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace436661284", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace436661284'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_message_or_no_results_displayed_test_data_id_tc03(PurchaseAppModule.java:80)
+	at ✽.Click Show Selected Items and verify error message or no results displayed (TestData ID: TC03)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:34)
+</pre></div></td>
+<td>7</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Optional Field: Mobile Number with invalid input", "testing site1"</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at stepDefinition.InvoiceAppModule.click_submit_and_validate_error_or_lack_of_success_message_from_test_data_id_tc06(InvoiceAppModule.java:111)
+	at ✽.Click Submit and validate error or lack of success message from testData id TC06(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:51)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace277549599", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace277549599'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at stepDefinition.InvoiceAppModule.click_submit_and_validate_error_or_lack_of_success_message_from_test_data_id_tc06(InvoiceAppModule.java:111)
+	at ✽.Click Submit and validate error or lack of success message from testData id TC06(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:51)
+</pre></div></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Total Purchase Cost for updated quantity", "testing site2"</td>
+<td><div><pre>java.lang.AssertionError: expected [true] but found [false]
+	at stepDefinition.PurchaseAppModule.check_if_total_updates_after_change(PurchaseAppModule.java:165)
+	at ✽.Check if total updates after change(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:69)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1436152367", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1436152367'><pre>java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at stepDefinition.PurchaseAppModule.check_if_total_updates_after_change(PurchaseAppModule.java:165)
+	at ✽.Check if total updates after change(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:69)
+</pre></div></td>
+<td>6</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Fields: Amount using invalid input", "testing site1"</td>
+<td><div><pre>java.lang.AssertionError: expected [false] but found [true]
+	at stepDefinition.InvoiceAppModule.click_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc09(InvoiceAppModule.java:144)
+	at ✽.Click Register and validate error or lack of success message from testData id TC09(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:65)
+... Removed 4 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace936618636", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace936618636'><pre>java.lang.AssertionError: expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at org.testng.Assert.assertFalse(Assert.java:89)
+	at stepDefinition.InvoiceAppModule.click_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc09(InvoiceAppModule.java:144)
+	at ✽.Click Register and validate error or lack of success message from testData id TC09(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:65)
+</pre></div></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Fields: Amount using valid input", "testing site1"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Format: No user type selected", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate quantity format : Entry value beyond available stock", "testing site2"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate show items : Display only selected items and their quantities", "testing site2"</td>
+<td></td>
+<td>8</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate show items : Hide the selected items section", "testing site2"</td>
+<td></td>
+<td>18</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate required fields: Selecting no item with or without quantity", "testing site2"</td>
+<td></td>
+<td>11</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Confirm Success Message on Submission", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Fields: Customer Name using valid input", "testing site1"</td>
+<td></td>
+<td>7</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Status Selection with empty selection", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Field: Invoice Number with invalid input", "testing site1"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate quantity format : Valid numeric input within stock limit", "testing site2"</td>
+<td></td>
+<td>7</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Category Selection with no category selected", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Formats : Selecting one user type", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Category Selection with a category selected", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate show items : No items are selected", "testing site2"</td>
+<td></td>
+<td>12</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Optional Field: Mobile Number with valid input", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate required fields: Selected items valid input", "testing site2"</td>
+<td></td>
+<td>7</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Optional Field – Comments with empty input", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Status Selection with a status selected", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Total Purchase Cost Calculation", "testing site2"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Field: Customer Name using invalid input", "testing site1"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Field: Invoice Number with valid input", "testing site1"</td>
+<td></td>
+<td>2</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Optional Field: Mobile Number without input", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Required Fields: Amount using empty input", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate Optional Field – Comments with comment entered", "testing site1"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+<tr>
+<td title='runner.StepRunner.runScenario()'><b>runScenario</b><br>Test class: runner.StepRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Selected Items Validation", "testing site2"</td>
+<td></td>
+<td>1</td>
+<td>runner.StepRunner@6c40365c</td></tr>
+</table><p>
+</body>
+</html>

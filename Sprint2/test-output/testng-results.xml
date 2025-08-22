@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="32" passed="26" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-22T00:53:40 IST" name="Sprint2" finished-at="2025-08-22T00:55:59 IST" duration-ms="139178">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-08-22T00:53:40 IST" name="Test" finished-at="2025-08-22T00:55:59 IST" duration-ms="139178">
+      <class name="runner.StepRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:40 IST" name="setUpClass" finished-at="2025-08-22T00:53:40 IST" duration-ms="614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@efe75a2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:48 IST" duration-ms="7556" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Fields: Customer Name using valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:50 IST" duration-ms="2380" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Field: Customer Name using invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:52 IST" duration-ms="2062" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Field: Invoice Number with valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:52 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:54 IST" duration-ms="2119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Field: Invoice Number with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:56 IST" duration-ms="1915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Optional Field: Mobile Number with valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:53:58 IST" duration-ms="2068" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Optional Field: Mobile Number with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at stepDefinition.InvoiceAppModule.click_submit_and_validate_error_or_lack_of_success_message_from_test_data_id_tc06(InvoiceAppModule.java:111)
+at ✽.Click Submit and validate error or lack of success message from testData id TC06(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:51)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:53:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:00 IST" duration-ms="1882" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Optional Field: Mobile Number without input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:00 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:02 IST" duration-ms="2037" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Fields: Amount using valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:04 IST" duration-ms="2064" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Fields: Amount using invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at stepDefinition.InvoiceAppModule.click_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc09(InvoiceAppModule.java:144)
+at ✽.Click Register and validate error or lack of success message from testData id TC09(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:65)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:06 IST" duration-ms="1919" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Required Fields: Amount using empty input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:08 IST" duration-ms="1984" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Optional Field – Comments with comment entered"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:10 IST" duration-ms="1817" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Optional Field – Comments with empty input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:12 IST" duration-ms="1901" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Status Selection with a status selected"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:14 IST" duration-ms="1810" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Status Selection with empty selection"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:16 IST" duration-ms="1958" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Category Selection with a category selected"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:17 IST" duration-ms="1790" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Category Selection with no category selected"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:19 IST" duration-ms="1962" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Confirm Success Message on Submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:21 IST" duration-ms="1899" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Formats : Selecting one user type"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:23 IST" duration-ms="1991" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Format : Selecting multiple user types"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at stepDefinition.InvoiceAppModule.click_on_register_and_validate_error_or_lack_of_success_message_from_test_data_id_tc19(InvoiceAppModule.java:254)
+at ✽.Click on Register and validate error or lack of success message from testData id TC19(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module1.feature:107)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:23 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:25 IST" duration-ms="1977" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Format: No user type selected"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site1"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:27 IST" duration-ms="1548" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Selected Items Validation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:34 IST" duration-ms="7044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate quantity format : Valid numeric input within stock limit"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:41 IST" duration-ms="7507" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate quantity format : Invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_message_or_no_results_displayed_test_data_id_tc03(PurchaseAppModule.java:80)
+at ✽.Click Show Selected Items and verify error message or no results displayed (TestData ID: TC03)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:34)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:44 IST" duration-ms="2347" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate quantity format : Entry value beyond available stock"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:51 IST" duration-ms="7440" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required fields: Selected items valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:54:59 IST" duration-ms="7353" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate quantity format : Negative quantity values"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at stepDefinition.PurchaseAppModule.click_show_selected_items_and_verify_error_or_no_results_tc06(PurchaseAppModule.java:114)
+at ✽.Click Show Selected Items and verify error or no results (TC06)(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:46)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:54:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:07 IST" duration-ms="8307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate show items : Display only selected items and their quantities"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:09 IST" duration-ms="2349" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Total Purchase Cost Calculation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:09 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:27 IST" duration-ms="18208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate show items : Hide the selected items section"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:40 IST" duration-ms="12391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate show items : No items are selected"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:52 IST" duration-ms="11980" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate required fields: Selecting no item with or without quantity"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:52 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-08-22T00:55:59 IST" duration-ms="6891" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate Total Purchase Cost for updated quantity"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["testing site2"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at stepDefinition.PurchaseAppModule.check_if_total_updates_after_change(PurchaseAppModule.java:165)
+at ✽.Check if total updates after change(file:///C:/Users/imran/OneDrive/Desktop/Sprint2Final/Sprint2Final/Sprint2/src/test/resources/features/Module2.feature:69)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.StepRunner@6c40365c]" started-at="2025-08-22T00:55:59 IST" name="tearDownClass" finished-at="2025-08-22T00:55:59 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.StepRunner -->
+    </test> <!-- Test -->
+  </suite> <!-- Sprint2 -->
+</testng-results>
